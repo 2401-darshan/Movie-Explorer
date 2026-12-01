@@ -1,0 +1,52 @@
+/* ===== Movie Explorer - custom styles ===== */
+
+/* 1. Colour variables */
+:root {
+  --bg: #0f172a;        /* page background */
+  --card-bg: #1e293b;   /* card background */
+  --accent: #dc3545;    /* red accent */
+  --text: #e2e8f0;      /* main text */
+}
+
+/* 2. Base */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* 3. Navbar */
+.navbar { background-color: #020617; border-bottom: 2px solid var(--accent); }
+.navbar .nav-link { color: #cbd5e1; }
+.navbar .nav-link:hover { color: #fff; }
+.navbar .nav-link.active { color: var(--accent); font-weight: bold; } /* active page highlight */
+
+/* 4. Hero banner */
+.hero {
+  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url("../images/hero.svg") center/cover no-repeat;
+  padding: 90px 0;
+}
+
+/* 5. Headings */
+.section-title { border-left: 4px solid var(--accent); padding-left: 10px; margin: 25px 0 15px; }
+h1.section-title.text-center, h2.section-title.text-center { border-left: none; padding-left: 0; }
+.category { font-size: 1rem; margin: 4px; padding: 10px 18px; }
+
+/* 6. Movie cards with hover effect */
+.movie-card {
+  background-color: var(--card-bg);
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,.4);
+  transition: transform .3s, box-shadow .3s;
+}
+.movie-card:hover { transform: translateY(-6px); box-shadow: 0 10px 20px rgba(220,53,69,.4); }
+
+/* 7. Details page */
+.poster-big { border-radius: 10px; box-shadow: 0 6px 16px rgba(0,0,0,.6); }
+.review-card { background-color: var(--card-bg); color: var(--text); border: none; }
+
+/* 8. Form */
+.contact-form { background-color: var(--card-bg); padding: 20px; border-radius: 10px; }
+
+/* 9. Footer */
+.site-footer { background-color: #020617; color: #94a3b8; }
